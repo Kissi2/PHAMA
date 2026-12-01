@@ -1,10 +1,14 @@
 import type { IconName } from '../shared/icons';
+import type { PhoneEntry } from '../shared/pill-modal';
 
 export const CONTACT_EMAIL = 'tresopharm@gmail.com';
 
 
 /** Numéros de l'équipe commerciale affichés dans la bulle « Contacter l'équipe » (header et encadré de contact). */
-export const SALES_PHONES = ['+225 07 08 72 68 83', '+225 01 03 52 14 52'];
+export const SALES_PHONES: PhoneEntry[] = [
+  { caption: 'Équipe commerciale', number: '+225 07 08 72 68 83' },
+  { number: '+225 01 03 52 14 52' },
+];
 
 export const NAV_LINKS = [
   { label: 'Produit', href: '#produit' },

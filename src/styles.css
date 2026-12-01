@@ -248,6 +248,7 @@ button.btn{font-family:inherit}
 /* Bulle de conversation verte, pointe en bas à gauche. */
 .bubble{position:relative;display:flex;flex-direction:column;gap:6px;padding:20px 48px 20px 24px;background:var(--logo-green);color:#fff;border-radius:var(--r-sm);border-bottom-left-radius:2px;box-shadow:0 24px 48px -16px rgba(0,0,0,.5)}
 .bubble::after{content:"";position:absolute;left:0;bottom:-12px;border-style:solid;border-width:12px 14px 0 0;border-color:var(--logo-green) transparent transparent transparent}
+.bubble-caption{font-size:13px;font-weight:600;letter-spacing:.02em;opacity:.85;margin-bottom:-4px}
 .bubble-num{font-family:var(--display);font-weight:800;font-size:clamp(19px,2.6vw,23px);letter-spacing:-.01em;white-space:nowrap;color:#fff}
 .bubble-num:hover{text-decoration:underline;text-underline-offset:4px}
 .bubble-close{position:absolute;top:8px;right:8px;width:28px;height:28px;border-radius:50%;border:0;background:rgba(255,255,255,.18);color:#fff;display:grid;place-items:center;cursor:pointer}
